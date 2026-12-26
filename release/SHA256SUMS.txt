@@ -1,0 +1,4 @@
+f9eb31a2b951fff40041344fdded1cc1579975d000eb51e21be89ab86c642c3f  batteryhub-json.exe
+70a41f672e4be231d0fcb9cee1fbeb2cdead9cd50409640c429f1063dfc55246  batteryhub-taskbar.exe
+4b71cb15a02cdd5d29054d584a6acd4ce7a311a142782a900b2788a18ad4edd2  TrayHub-Setup-v1.0.0.exe
+3d96f17bc3e550f4fd3e70cc5741d3f7518ca08d1903284c8c49ee945d9b6d7d  BatteryHub-Components-Addon-x64.dll
