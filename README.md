@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/fth2745/TrayHub/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.0-7FA8D6?style=flat-square&logo=github" alt="Latest Release"></a>
+  <a href="https://github.com/fth2745/TrayHub/releases/latest"><img src="https://img.shields.io/badge/release-v1.1-7FA8D6?style=flat-square&logo=github" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/language-Rust-dea584?style=flat-square&logo=rust" alt="Written in Rust">
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(x64)-0078D6?style=flat-square&logo=windows" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/renderer-Win32%20GDI%20%2B%20DWM-1B2028?style=flat-square" alt="Win32 GDI + DWM">
@@ -68,7 +68,7 @@ Download the latest binaries from [**Releases**](https://github.com/fth2745/Tray
 
 | File | Description |
 | :--- | :--- |
-| `TrayHub-Setup-v1.0.0.exe` | Windows x64 installer (per-user install, no administrator privileges required, automatic settings migration) |
+| `TrayHub-Setup-v1.1.exe` | Windows x64 installer (per-user install, no administrator privileges required, automatic settings migration) |
 | `trayhub-taskbar.exe` | Portable main taskbar & dashboard executable |
 | `trayhub-json.exe` | Headless CLI tool outputting all device statuses as JSON to `stdout` |
 | `BatteryHub-Components-Addon-x64.dll` | Hardware telemetry & sensor companion library |
