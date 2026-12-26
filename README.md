@@ -162,6 +162,5 @@ cargo test --release --manifest-path addons\components\Cargo.toml
 
 Bu proje aşağıdaki açık kaynak çalışmalara dayanmakta ve onlardan ilham almaktadır:
 
-- **BatteryHub v3.0 (Rust):** [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) — Ana mimari, görev çubuğu widget sistemi ve cihaz sürücüleri.
-- **Wireless Device Battery Monitor (C++):** [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) — Orijinal fikir, görev çubuğu görünümü ve protokol keşifleri.
-- **UI Moments:** [guanmo-ai/ui-moments](https://guanmo-ai.github.io/ui-moments/) (MIT) — Mikro-etkileşim ve animasyon ilhamı.
+- **BatteryHub v3.0 (Rust):** [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) 
+- **Wireless Device Battery Monitor (C++):** [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) 
