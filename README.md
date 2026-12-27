@@ -113,5 +113,5 @@ cargo build --release --manifest-path installer\Cargo.toml
 **TrayHub** is licensed under the **GNU General Public License v3.0 or later (`GPL-3.0-or-later`)**.
 
 ### Upstream Attribution
-- **BatteryHub:** TrayHub is built upon and rebranded from [BatteryHub (Wireless Device Battery Monitor)](https://github.com/ferloom/Wireless-Device-Battery-Monitor) by `ferloom`, originally inspired by [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor). All upstream wireless device protocols, history engine, and GPL-3.0 licensing are gratefully acknowledged and preserved.
+- **BatteryHub:** TrayHub is built upon and rebranded from **BatteryHub (Wireless Device Battery Monitor)** by `ferloom`, originally inspired by `krisgfx9/Wireless-Device-Battery-Monitor`. All upstream wireless device protocols, history engine, and GPL-3.0 licensing are gratefully acknowledged and preserved.
 - **TrayHardwareMonitor:** Hardware telemetry, sensor polling, process inspection, and system-tray sensor integration were adapted from **TrayHardwareMonitor**.
