@@ -59,24 +59,7 @@ It unifies **wireless peripheral battery & device configuration** with **live PC
   - **Tide Progress (`Ring` | `Tide`):** Optional dual-wave liquid battery gauge with slosh impulse physics and dual-layer contrast-masked numerals.
   - **Zero Idle Timer Overhead:** Animation timers automatically stop when springs settle or the window is minimized.
 - **23 Built-in Languages** & **JSON CLI (`trayhub-json.exe`)** for scripting and external integrations.
-
----
-
-## Download & Installation
-
-Download the latest binaries from [**Releases**](https://github.com/fth2745/TrayHub/releases/latest):
-
-| File | Description |
-| :--- | :--- |
-| `TrayHub-Setup-v1.1.exe` | Windows x64 installer (per-user install, no administrator privileges required, automatic settings migration) |
-| `trayhub-taskbar.exe` | Portable main taskbar & dashboard executable |
-| `trayhub-json.exe` | Headless CLI tool outputting all device statuses as JSON to `stdout` |
-| `BatteryHub-Components-Addon-x64.dll` | Hardware telemetry & sensor companion library |
-| `SHA256SUMS.txt` | SHA-256 verification checksums |
-
-> [!TIP]
-> For maximum text sharpness on high-DPI displays, verify **Settings → Appearance → App scale** is set to **100%** (or your preferred native step) and pick `Segoe UI Variable` or your preferred system font.
-
+- 
 ---
 
 ## Building from Source (Windows x64)
